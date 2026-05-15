@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Skinlytics design tokens (mirrors Skinlytics/app/static/css/style.css)
+ * Sage-green brand on warm-cream backgrounds. Playfair serif headings,
+ * Inter body. shadcn semantic vars are tuned to point at the legacy palette.
+ */
+
+@layer base {
+  :root {
+    /* shadcn semantic — backed by legacy palette */
+    --background: 35 100% 97%; /* cream #FFF8F0 */
+    --foreground: 0 0% 10%;    /* #1a1a1a */
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+    --primary: 73 33% 36%;     /* sage #6B7B3F */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 38 30% 93%;   /* beige #F5F0E8 */
+    --secondary-foreground: 0 0% 10%;
+    --muted: 38 30% 93%;
+    --muted-foreground: 220 8% 50%;
+    --accent: 73 33% 36%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 354 70% 54%; /* status danger */
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 73 33% 36%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif font-bold;
+  }
+}
+
+/* Hero accent gradient line (legacy) */
+.hero-accent-line {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #6B7B3F,
+    #8BFF6B,
+    #6B7B3F,
+    transparent
+  );
+}
+
+/* Confidence bar fill animation */
+.confidence-fill {
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.2s;
+}
+
+/* ============================================================
+ * Toast — Skinlytics brand mark
+ * Prepends a small sage leaf + "Skinlytics" wordmark above the
+ * toast title so notifications are clearly identifiable as coming
+ * from the app and visually consistent with the navbar/footer.
+ *
+ * The leaf is the lucide Leaf path encoded as a data URI so we
+ * don't need a separate <img>.
+ * ============================================================ */
+.skinlytics-toast {
+  padding-top: 30px !important;
+  padding-bottom: 14px !important;
+  padding-right: 36px !important;
+  position: relative;
+  min-width: 320px;
+}
+
+.skinlytics-toast::before {
+  content: "Skinlytics";
+  position: absolute;
+  top: 8px;
+  left: 36px;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #6B7B3F;
+}
+
+.skinlytics-toast::after {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 16px;
+  width: 14px;
+  height: 14px;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%236B7B3F' fill-opacity='0.85' stroke='%236B7B3F' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19.2 2.96c.4-.27.97-.21 1.31.13.64.65.81 2.39.61 3.92-.5 3.93-3.07 6.3-7.12 7.59-2.6.83-4.05 1.46-6 3.4'/><path d='M2 21c0-3 1.85-5.36 5.08-6'/></svg>");
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+/* Sonner's close-button defaults to the top-LEFT corner, which overlaps our
+ * Skinlytics brand mark. Move it to the top-right where the user expects it. */
+.skinlytics-toast [data-close-button] {
+  left: auto !important;
+  right: -8px !important;
+  top: -8px !important;
+  background: #ffffff !important;
+  border-color: #e5e7eb !important;
+  color: #6b7280 !important;
+}
+.skinlytics-toast [data-close-button]:hover {
+  color: #1a1a1a !important;
+  background: #F5F0E8 !important;
+}

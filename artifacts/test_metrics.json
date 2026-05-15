@@ -1,0 +1,11 @@
+{
+  "test_loss": 0.478,
+  "test_accuracy": 0.8559,
+  "balanced_accuracy": 0.8045,
+  "precision_macro": 0.8125,
+  "recall_macro": 0.8045,
+  "f1_macro": 0.8064,
+  "precision_weighted": 0.859,
+  "recall_weighted": 0.8559,
+  "f1_weighted": 0.8561
+}

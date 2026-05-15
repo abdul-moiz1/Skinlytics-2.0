@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.pytest_cache/
+venv/
+env/
+.venv/
+
+# Environments / secrets
+.env
+.env.local
+.env.*.local
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+
+# FastAPI / SQLAlchemy
+api/instance/
+api/uploads/
+api/.pytest_cache/
+
+# ML artifacts (heavy / generated)
+artifacts/checkpoints/
+ml/runs/
+ml/__pycache__/
+data/
+
+# Old Flask app kept on disk as reference until parity = 100% (then delete the folder)
+Skinlytics/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

@@ -1,0 +1,101 @@
+{
+  "eczema": {
+    "display_name": "Eczema",
+    "treatment": "moisturizers (emollients), ceramide creams, mild topical corticosteroids, fragrance-free cleansers",
+    "summary": [
+      "Eczema is commonly managed by repairing and protecting the skin barrier.",
+      "Use gentle, fragrance-free products and moisturize regularly to reduce flare-ups.",
+      "If symptoms persist or worsen, consult a dermatologist for a personalized plan."
+    ]
+  },
+  "tinea": {
+    "display_name": "Tinea Ringworm / Candidiasis",
+    "treatment": "antifungal creams (clotrimazole, miconazole), antifungal powders, keep skin dry",
+    "summary": [
+      "Fungal skin infections usually improve with consistent topical antifungal treatment.",
+      "Keeping affected areas clean and dry helps prevent recurrence.",
+      "Seek medical care if infection spreads, is painful, or does not improve."
+    ]
+  },
+  "seborrheic_keratoses": {
+    "display_name": "Seborrheic Keratoses",
+    "treatment": "no treatment usually needed, keratolytic agents (salicylic acid), moisturizers",
+    "summary": [
+      "Seborrheic keratoses are often benign and may not require treatment.",
+      "Moisturizers and keratolytic products can improve skin texture if needed.",
+      "Clinical assessment is recommended if a lesion changes in shape, size, or color."
+    ]
+  },
+  "psoriasis": {
+    "display_name": "Psoriasis / Lichen Planus",
+    "treatment": "topical corticosteroids, vitamin D analog creams, moisturizers, anti-inflammatory ointments",
+    "summary": [
+      "Inflammatory conditions like psoriasis are often managed with anti-inflammatory topicals.",
+      "Daily moisturization helps reduce scaling, dryness, and irritation.",
+      "Persistent disease may require dermatologist-guided long-term therapy."
+    ]
+  },
+  "bkl": {
+    "display_name": "Benign Keratosis-like Lesions (BKL)",
+    "treatment": "usually no treatment, moisturizers, keratolytic creams",
+    "summary": [
+      "BKL lesions are usually benign and often monitored rather than actively treated.",
+      "Supportive skin care can improve comfort and appearance.",
+      "Get medical review if lesions rapidly change or become symptomatic."
+    ]
+  },
+  "mnv": {
+    "display_name": "Melanocytic Nevi (MNV)",
+    "treatment": "no treatment required, sunscreen, skin monitoring",
+    "summary": [
+      "Most melanocytic nevi are benign and need observation instead of treatment.",
+      "Use broad-spectrum sunscreen and monitor for suspicious ABCDE changes.",
+      "Consult a dermatologist if any mole changes noticeably over time."
+    ]
+  },
+  "bcc": {
+    "display_name": "Basal Cell Carcinoma (BCC)",
+    "treatment": "requires medical treatment (not OTC), sun protection, avoid UV exposure",
+    "summary": [
+      "BCC needs professional diagnosis and treatment; over-the-counter care is not sufficient.",
+      "Early medical treatment typically improves outcomes.",
+      "Use strict sun protection and avoid unnecessary UV exposure."
+    ]
+  },
+  "atopic_dermatitis": {
+    "display_name": "Atopic Dermatitis",
+    "treatment": "heavy moisturizers, ceramide creams, mild steroids, anti-itch lotions",
+    "summary": [
+      "Atopic dermatitis is managed by frequent barrier repair and itch control.",
+      "Consistent moisturizer use reduces dryness and relapses.",
+      "Medical review is important for recurrent or severe flares."
+    ]
+  },
+  "melanoma": {
+    "display_name": "Melanoma",
+    "treatment": "no OTC treatment, requires urgent medical care, strict sun protection",
+    "summary": [
+      "Melanoma is a serious condition that requires urgent specialist evaluation.",
+      "Do not rely on home or OTC treatment when melanoma is suspected.",
+      "Seek prompt dermatology or oncology care and maintain strict UV protection."
+    ]
+  },
+  "warts": {
+    "display_name": "Warts / Molluscum / Viral Infections",
+    "treatment": "salicylic acid, cryotherapy (clinical), antiviral topicals (supportive), hygiene care",
+    "summary": [
+      "Viral lesions may respond to keratolytic or clinical therapies depending on severity.",
+      "Good hygiene reduces spread to nearby skin or other people.",
+      "See a clinician if lesions are painful, persistent, or rapidly spreading."
+    ]
+  },
+  "default": {
+    "display_name": "General Skin Condition",
+    "treatment": "basic skin hydration, gentle cleansers, sun protection, clinical evaluation if uncertain",
+    "summary": [
+      "This prediction should be treated as a screening aid, not a confirmed diagnosis.",
+      "Use gentle skin care and avoid irritants until a specialist confirms the condition.",
+      "Consult a dermatologist for definitive diagnosis and treatment planning."
+    ]
+  }
+}
