@@ -1,4 +1,4 @@
-import { createBrowserRouter, Navigate } from "react-router-dom";
+import { createBrowserRouter } from "react-router-dom";
 import { AppLayout } from "@/components/layout/AppLayout";
 import { ProtectedRoute } from "@/components/layout/ProtectedRoute";
 import { AdminShell } from "@/components/admin/AdminShell";
@@ -13,6 +13,8 @@ import ScanHistory from "@/pages/ScanHistory";
 import Quiz from "@/pages/Quiz";
 import QuizResult from "@/pages/QuizResult";
 import Recommendations from "@/pages/Recommendations";
+import AdminLogin from "@/pages/admin/AdminLogin";
+import AdminDashboard from "@/pages/admin/AdminDashboard";
 import Users from "@/pages/admin/Users";
 import BlogAdmin from "@/pages/admin/BlogAdmin";
 import QuizAdmin from "@/pages/admin/QuizAdmin";
@@ -87,15 +89,18 @@ export const router = createBrowserRouter([
   // Admin — entirely separate shell, distinct UI
   // ============================================================
   {
+    path: "/admin/login",
+    element: <AdminLogin />,
+  },
+  {
     path: "/admin",
     element: (
-      <ProtectedRoute requireAdmin>
+      <ProtectedRoute requireAdmin loginPath="/admin/login">
         <AdminShell />
       </ProtectedRoute>
     ),
     children: [
-      // Default landing inside the admin shell
-      { index: true, element: <Navigate to="/admin/blog" replace /> },
+      { index: true, element: <AdminDashboard /> },
       // Super-admin only — guard layered on top of the admin guard
       {
         path: "users",

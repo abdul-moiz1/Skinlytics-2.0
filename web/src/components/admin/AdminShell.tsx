@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
 import {
   ArrowLeft,
+  LayoutDashboard,
   BookOpen,
   Droplet,
   HelpCircle,
@@ -46,6 +47,7 @@ interface NavItem {
 }
 
 const NAV: NavItem[] = [
+  { to: "/admin", label: "Workspace", icon: <LayoutDashboard className="h-4 w-4" /> },
   { to: "/admin/users", label: "Users", icon: <UsersIcon className="h-4 w-4" />, superAdminOnly: true },
   { to: "/admin/blog", label: "Blog Posts", icon: <BookOpen className="h-4 w-4" /> },
   { to: "/admin/quiz", label: "Quiz Questions", icon: <HelpCircle className="h-4 w-4" /> },
@@ -215,7 +217,9 @@ function SidebarNav({
       </div>
       {items.map((item) => {
         const isActive =
-          pathname === item.to || pathname.startsWith(item.to + "/");
+          item.to === "/admin"
+            ? pathname === "/admin"
+            : pathname === item.to || pathname.startsWith(item.to + "/");
         return (
           <NavLink
             key={item.to}

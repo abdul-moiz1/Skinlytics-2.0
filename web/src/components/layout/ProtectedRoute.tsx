@@ -6,12 +6,14 @@ interface ProtectedRouteProps {
   children: ReactNode;
   requireAdmin?: boolean;
   requireSuperAdmin?: boolean;
+  loginPath?: string;
 }
 
 export function ProtectedRoute({
   children,
   requireAdmin,
   requireSuperAdmin,
+  loginPath = "/login",
 }: ProtectedRouteProps) {
   const { user, isLoading, isAuthenticated } = useAuth();
   const location = useLocation();
@@ -25,7 +27,7 @@ export function ProtectedRoute({
   }
 
   if (!isAuthenticated || !user) {
-    return <Navigate to="/login" state={{ from: location }} replace />;
+    return <Navigate to={loginPath} state={{ from: location }} replace />;
   }
 
   if (requireSuperAdmin && !user.is_super_admin) {

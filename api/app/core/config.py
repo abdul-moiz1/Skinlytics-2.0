@@ -19,6 +19,8 @@ class Settings(BaseSettings):
     UPLOAD_DIR: str = "./uploads"
     MAX_UPLOAD_BYTES: int = 5_242_880
     MODEL_PATH: str = "../artifacts/best_efficientnetb0.pth"
+    GEMINI_API_KEY: str = ""
+    GEMINI_MODEL: str = "gemini-2.0-flash"
     # Comma-separated list of allowed origins (e.g. "http://localhost:5173,http://localhost:3000")
     CORS_ORIGINS: str = "http://localhost:5173"
 

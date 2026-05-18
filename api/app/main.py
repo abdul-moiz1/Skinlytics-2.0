@@ -64,12 +64,14 @@ def health() -> dict:
 from app.routers.auth import admin_router as user_admin_router  # noqa: E402
 from app.routers.auth import router as auth_router  # noqa: E402
 from app.routers.blog import router as blog_router  # noqa: E402
+from app.routers.chat import router as chat_router  # noqa: E402
 from app.routers.quiz import router as quiz_router  # noqa: E402
 from app.routers.recommendation import router as recommendation_router  # noqa: E402
 from app.routers.scan import router as scan_router  # noqa: E402
 
 app.include_router(auth_router)
 app.include_router(user_admin_router)
+app.include_router(chat_router)
 app.include_router(scan_router)
 app.include_router(quiz_router)
 app.include_router(recommendation_router)
